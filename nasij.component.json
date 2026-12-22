@@ -1,0 +1,24 @@
+{
+  "schema": "nasij.declaration.v1",
+  "id": "lsp",
+  "kind": "tool",
+  "status": "preview",
+  "provides": [
+    "lsp-session"
+  ],
+  "requires": [
+    {
+      "capability": "compiler-check",
+      "provider": "burhan",
+      "relation": "build",
+      "revision": ""
+    },
+    {
+      "capability": "json",
+      "provider": "burhan",
+      "relation": "build",
+      "revision": ""
+    }
+  ],
+  "proof_path": "README.md"
+}
