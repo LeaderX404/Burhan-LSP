@@ -46,7 +46,7 @@ def run(core, seed):
         server.stdin.write(b"Content-Length: 1\r\n\r\n{")
         server.stdin.flush()
         assert receive()["error"]["code"] == -32700
-        uri = "file:///ملف.burhan"
+        uri = "file:///ملف.برهان"
         doc = {"uri": uri, "languageId": "burhan", "version": 1, "text": 'اطبع "ع🙂"، )\n'}
         transmit("textDocument/didOpen", {"textDocument": doc}, fragment=True)
         response = receive()
