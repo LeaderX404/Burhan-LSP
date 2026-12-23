@@ -13,19 +13,19 @@
       "capability": "compiler-diagnostic-buffer-v1",
       "provider": "burhan",
       "relation": "build",
-      "revision": "a69b86efe8cc9e31db255706cf5df0afea297978"
+      "revision": "17514c80ddc2f7fc4147bb68735836b68b922850"
     },
     {
       "capability": "stdio-utf8-exact",
       "provider": "burhan",
       "relation": "build",
-      "revision": "a69b86efe8cc9e31db255706cf5df0afea297978"
+      "revision": "17514c80ddc2f7fc4147bb68735836b68b922850"
     },
     {
       "capability": "json",
       "provider": "burhan",
       "relation": "build",
-      "revision": "a69b86efe8cc9e31db255706cf5df0afea297978"
+      "revision": "17514c80ddc2f7fc4147bb68735836b68b922850"
     }
   ],
   "proof_path": "README.md"
