@@ -56,7 +56,7 @@ def analyze(seed, source):
     # Never execute input, and never read from the client's URI. Project imports
     # are deliberately out of scope in this isolated, one-buffer experiment.
     with tempfile.TemporaryDirectory(prefix="burhan-lsp-") as directory:
-        file = Path(directory, "buffer.burhan")
+        file = Path(directory, "buffer.برهان")
         file.write_bytes(source.encode())
         result = subprocess.run(
             [seed, "--check", str(file)], cwd=directory, capture_output=True, timeout=5
