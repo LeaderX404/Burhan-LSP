@@ -11,13 +11,13 @@
       "capability": "compiler-check",
       "provider": "burhan",
       "relation": "build",
-      "revision": ""
+      "revision": "30b420a1461072dc58238db7a3257766a8d86ee0"
     },
     {
       "capability": "json",
       "provider": "burhan",
       "relation": "build",
-      "revision": ""
+      "revision": "30b420a1461072dc58238db7a3257766a8d86ee0"
     }
   ],
   "proof_path": "README.md"
