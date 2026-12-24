@@ -4,20 +4,28 @@
   "kind": "tool",
   "status": "preview",
   "provides": [
-    "lsp-session"
+    "lsp-session",
+    "lsp-native-stdio",
+    "lsp-structured-diagnostics"
   ],
   "requires": [
     {
-      "capability": "compiler-check",
+      "capability": "compiler-diagnostic-buffer-v1",
       "provider": "burhan",
       "relation": "build",
-      "revision": "30b420a1461072dc58238db7a3257766a8d86ee0"
+      "revision": "17514c80ddc2f7fc4147bb68735836b68b922850"
+    },
+    {
+      "capability": "stdio-utf8-exact",
+      "provider": "burhan",
+      "relation": "build",
+      "revision": "17514c80ddc2f7fc4147bb68735836b68b922850"
     },
     {
       "capability": "json",
       "provider": "burhan",
       "relation": "build",
-      "revision": "30b420a1461072dc58238db7a3257766a8d86ee0"
+      "revision": "17514c80ddc2f7fc4147bb68735836b68b922850"
     }
   ],
   "proof_path": "README.md"
